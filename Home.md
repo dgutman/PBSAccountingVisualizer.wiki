@@ -4,6 +4,9 @@ Welcome to the PBSAccountingVisualizer wiki!
 This will analyze log files from the "accounting" directory under server_priv that torque uses for job accounting.
 
 
+So E vs S ---- E is executed... S means submitted...
+
+
 A sample output line looks as per below....
 
 So looking at this file... this is what it tells me...
